@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER AND NAVIGATION -->
+  <div class="fixed-header" id="fixedHeader">
+    <header>
+      <h1>My Student Portfolio</h1>
+      <p>A Little Introduction About Myself</p>
+    </header>
+
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#academics">Academics</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="accent-bar"></div>
+  </div>
+
+  <!-- HOME -->
+  <section class="banner" id="home">
+    <div class="banner-slider" id="bannerSlider">
+      <img src="fel.jpg" alt="Home photo 1" class="banner-slide active">
+      <img src="ungsod.jpg" alt="Home photo 2" class="banner-slide">
+      <img src="me.jpg" alt="Home photo 3" class="banner-slide">
+    </div>
+
+    <div class="banner-overlay"></div>
+
+    <div class="banner-content">
+      <span class="eyebrow">WELCOME TO MY WORLD</span>
+      <h2>Hello! Welcome to My Portfolio</h2>
+      <p>Get to know me, my school journey, achievements, hobbies, and goals as a BSIT student.</p>
+      <a href="#about" class="primary-button">Discover My Story</a>
+    </div>
+
+    <div class="banner-controls">
+      <button type="button" id="bannerPrev">‹</button>
+      <div class="banner-dots" id="bannerDots"></div>
+      <button type="button" id="bannerNext">›</button>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- ABOUT ME -->
+    <section class="section" id="about">
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-card">
+        <div class="about-profile">
+
+          <img src="ungsod.jpg"
+               alt="My profile picture"
+               class="profile-image">
+
+          <div class="about-info">
+            <span class="eyebrow">GET TO KNOW ME</span>
+
+            <h3>Fel Margareth Ungsod</h3>
+
+            <p>
+              Hello! I am a first-year Bachelor of Science in
+              Information Technology student at the University
+              of Antique. I enjoy learning new things, improving
+              my skills, and exploring activities that help me
+              grow. I also love cooking, reading, biking,
+              listening to music, and dancing during my free time.
+            </p>
+
+            <span class="profile-tag">Future IT Professional</span>
+
+            <blockquote>
+              “Every day is a new chance to learn, improve,
+              and become a better version of myself.”
+              <strong>— My Personal Motto</strong>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <span>🎓</span>
+            <div>
+              <h4>Course</h4>
+              <p>BS Information Technology</p>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <span>📚</span>
+            <div>
+              <h4>Year Level</h4>
+              <p>1st Year College</p>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <span>💻</span>
+            <div>
+              <h4>Interests</h4>
+              <p>Technology and Learning</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACADEMICS -->
+    <section class="section panel" id="academics">
+
+      <h2 class="section-title">My Academic Journey</h2>
+
+      <p>
+        I am currently studying at the University of Antique,
+        College of Computing and Information Sciences.
+        My college journey helps me gain knowledge, develop
+        my abilities, and prepare for my future career.
+      </p>
+
+      <div class="goal-box">
+        <h3>My Personal Goal</h3>
+
+        <p>
+          My goal is to finish my studies, improve my knowledge
+          and skills in information technology, and become
+          a responsible IT professional who can create useful
+          projects and make a positive contribution to others.
+        </p>
+
+        <h4>My Steps to Success</h4>
+
+        <ol>
+          <li>Attend my classes and complete school activities on time.</li>
+          <li>Practice coding and review the lessons I have learned.</li>
+          <li>Work on projects that help me improve my skills.</li>
+          <li>Listen to feedback and learn from my mistakes.</li>
+        </ol>
+      </div>
+
+      <!-- TECH TOOLKIT -->
+      <h3 class="sub-title">My Tech Toolkit</h3>
+
+      <p class="muted">
+        Some of the tools and applications I use for my schoolwork.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tool</th>
+              <th>Used For</th>
+              <th>How Often</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>WebCode App</td>
+              <td>Writing and editing code on my phone</td>
+              <td>Daily</td>
+            </tr>
+
+            <tr>
+              <td>Google Chrome</td>
+              <td>Testing and viewing web pages</td>
+              <td>Daily</td>
+            </tr>
+
+            <tr>
+              <td>GitHub</td>
+              <td>Saving and sharing projects</td>
+              <td>Weekly</td>
+            </tr>
+
+            <tr>
+              <td>Canva</td>
+              <td>Creating school designs and presentations</td>
+              <td>Weekly</td>
+            </tr>
+
+            <tr>
+              <td>MS Word</td>
+              <td>Preparing documents and reports</td>
+              <td>Weekly</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- SKILLS -->
+      <h3 class="sub-title">My Skills</h3>
+
+      <p class="muted">
+        Skills I use and continue to develop as a student.
+      </p>
+
+      <div class="skills-grid">
+
+        <div class="skill">
+          <div>
+            <b>Basic HTML</b>
+            <span>Learning</span>
+          </div>
+          <div class="skill-track">
+            <i style="width:65%"></i>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div>
+            <b>Basic CSS</b>
+            <span>Learning</span>
+          </div>
+          <div class="skill-track">
+            <i style="width:60%"></i>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div>
+            <b>Problem Solving</b>
+            <span>Developing</span>
+          </div>
+          <div class="skill-track">
+            <i style="width:70%"></i>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div>
+            <b>Communication</b>
+            <span>Developing</span>
+          </div>
+          <div class="skill-track">
+            <i style="width:75%"></i>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div>
+            <b>Teamwork</b>
+            <span>Developing</span>
+          </div>
+          <div class="skill-track">
+            <i style="width:80%"></i>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div>
+            <b>Creativity</b>
+            <span>Developing</span>
+          </div>
+          <div class="skill-track">
+            <i style="width:75%"></i>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- LEARNING -->
+      <h3 class="sub-title">What I Am Learning</h3>
+
+      <ul class="learning-list">
+        <li>Creating web pages using HTML and CSS</li>
+        <li>Understanding basic programming concepts</li>
+        <li>Improving computer and technology skills</li>
+        <li>Building simple school projects</li>
+        <li>Practicing teamwork and communication</li>
+        <li>Using technology responsibly</li>
+      </ul>
+
+      <!-- HOBBIES -->
+      <h3 class="sub-title">My Hobbies and Interests</h3>
+
+      <p class="muted">
+        Activities I enjoy doing during my free time.
+      </p>
+
+      <ul class="interest-list">
+        <li>🍳 Cooking</li>
+        <li>📖 Reading</li>
+        <li>🚲 Biking</li>
+        <li>🎧 Listening to Music</li>
+        <li>💃 Dancing</li>
+      </ul>
+
+      <!-- FLIP CARDS -->
+      <div class="fun-facts">
+
+        <h3>A Little More About Me</h3>
+        <p>Tap each card to flip it.</p>
+
+        <div class="fact-grid">
+
+          <button class="flip-card" type="button">
+            <span class="flip-inner">
+              <span class="flip-front">
+                <b>🌱</b>
+                <strong>Learning</strong>
+                <small>Tap to flip</small>
+              </span>
+              <span class="flip-back">
+                I enjoy learning new things and improving myself little by little.
+              </span>
+            </span>
+          </button>
+
+          <button class="flip-card" type="button">
+            <span class="flip-inner">
+              <span class="flip-front">
+                <b>🎵</b>
+                <strong>Music</strong>
+                <small>Tap to flip</small>
+              </span>
+              <span class="flip-back">
+                Listening to music is one of the things I enjoy in my free time.
+              </span>
+            </span>
+          </button>
+
+          <button class="flip-card" type="button">
+            <span class="flip-inner">
+              <span class="flip-front">
+                <b>🍳</b>
+                <strong>Cooking</strong>
+                <small>Tap to flip</small>
+              </span>
+              <span class="flip-back">
+                I like cooking and trying different recipes.
+              </span>
+            </span>
+          </button>
+
+          <button class="flip-card" type="button">
+            <span class="flip-inner">
+              <span class="flip-front">
+                <b>🚲</b>
+                <strong>Adventure</strong>
+                <small>Tap to flip</small>
+              </span>
+              <span class="flip-back">
+                I enjoy biking and spending time exploring places.
+              </span>
+            </span>
+          </button>
+
+        </div>
+
+        <div class="flip-actions">
+          <button type="button" id="flipAll">Flip All</button>
+          <button type="button" class="outline-button" id="resetCards">
+            Reset
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section panel" id="achievements">
+
+      <h2 class="section-title">
+        My School Achievements and Activities
+      </h2>
+
+      <p class="muted">
+        A collection of school events, programs, projects,
+        and activities I have joined. Replace each sample image
+        with your own school photos.
+      </p>
+
+      <div class="achievement-grid">
+
+        <article class="achievement-card">
+          <img src="achievement 1.jpg" alt="School activity 1">
+          <div class="achievement-body">
+            <span class="tag">School Activity</span>
+            <h3>School Activity 1</h3>
+            <p>We joined robotics research with my classmates</p>
+          </div>
+        </article>
+
+        <article class="achievement-card">
+          <img src="achievement 2.jpg" alt="School activity 2">
+          <div class="achievement-body">
+            <span class="tag">Participation</span>
+            <h3>School Activity 2</h3>
+            <p> I successfully graduated in senior high school and I also get a award BEST IN CAPSTONE RESEARCH'</p>
+          </div>
+        </article>
+
+        <article class="achievement-card">
+          <img src="achievement 3.jpg" alt="School activity 3">
+          <div class="achievement-body">
+            <span class="tag">Project</span>
+            <h3>School Activity 3</h3>
+            <p>Created a personal portfolio using HTML and CSS.</p>
+          </div>
+        </article>
+
+        <article class="achievement-card">
+          <img src="achievement 4.jpg" alt="School activity 4">
+          <div class="achievement-body">
+            <span class="tag">Cheers and yells</span>
+            <h3>School Activity 4</h3>
+            <p>Participating in cheers and yells was an exciting and fun experience that brought everyone together with high energy and team spirit.</p>
+          </div>
+        </article>
+ 
+
+        <article class="achievement-card">
+          <img src="achievement 5.jpg" alt="School activity 6">
+          <div class="achievement-body">
+            <span class="tag">Experience</span>
+            <h3>School Activity 5</h3>
+            <p>Joining the Zumba competition with the other sections was a fun and energetic experience that brought everyone together through dancing.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="photo-note">
+        Tip: You can add more achievement cards by copying one card
+        in the HTML and changing its image name and details.
+      </p>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section panel" id="contact">
+
+      <h2 class="section-title">Let's Connect!</h2>
+
+      <p class="muted center">
+        Thank you for visiting my portfolio.
+        You can connect with me through my social media.
+      </p>
+
+
+
+        <img src="fel.jpg" alt="My Profile Picture"
+             class="connect-profile">
+
+        <h3>Fel Margareth Ungsod</h3>
+        <p>Future IT Professional</p>
+
+        <div class="contact-details">
+          
+           <script>
+  const contactForm = document.getElementById("contactForm");
+
+  if (contactForm) {
+    contactForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      // PALITAN ITO NG TOTOONG EMAIL MO:
+      const myEmail = "felmargarethmagbanua@gmail.com";
+
+      const name = document.getElementById("name")?.value || "";
+      const senderEmail = document.getElementById("email")?.value || "";
+      const message = document.getElementById("message")?.value || "";
+
+      const subject = encodeURIComponent("Portfolio Message from " + name);
+      const body = encodeURIComponent(
+        "Name: " + name + "\n" +
+        "Email: " + senderEmail + "\n\n" +
+        "Message:\n" + message
+      );
+
+      window.location.href = `mailto:${myEmail}?subject=${subject}&body=${body}`;
+    });
+  }
+</script>
+
+
+            <p>📱 <strong>Mobile Number:</strong>
+               09556007375
+            </p>
+
+            <p>📍 <strong>Location:</strong>
+                Zaragoza, Bugasong, Antique
+            </p>
+        </div>
+
+        <div class="social-links">
+            <a href="https://www.facebook.com/felmargarethungsod.magbanua.18"
+               target="_blank">Facebook</a>
+
+            <a href="https://www.instagram.com/_ifeellllllyoooouuuuu_?cnvx=MWplMG9lZjlmenFxcw=="
+               target="_blank">Instagram</a>
+        </div>
+
+    </div>
+</section>
+
+      <!-- CONTACT FORM -->
+      <div class="form-box">
+      <h2>Send Me a Message</h2>
+      <form id="contactForm">
+        <label>Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Your Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label>Reason for Messaging</label>
+        <select id="reason">
+          <option>Just saying hello</option>
+          <option>I have a question</option>
+          <option>Let's work together</option>
+        </select>
+
+        <label>Your Message</label>
+        <textarea id="message" rows="5" placeholder="Type your message..." required></textarea>
+
+        <button type="submit" class="btn">Send Message →</button>
+        <p id="formMessage"></p>
+      </form>
+    </div>
+  </div>
+
+      <!-- IT PROFILE PDF -->
+      <div class="it-profile">
+
+        <div>
+          <span class="pdf-icon">📄</span>
+          <div>
+            <h3>My IT Profile</h3>
+            <p>
+              View my IT profile and learn more about
+              my skills and school work.
+            </p>
+          </div>
+        </div>
+
+        <a class="primary-button"
+           href="GEE22.pdf"
+           target="_blank"
+           rel="noopener noreferrer">
+          View IT Profile
+        </a>
+
+      </div>
+
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="accent-bar"></div>
+
+    <p class="footer-name">
+      Created by: Fel Margareth Ungsod
+    </p>
+
+    <p>© 2026 My Student Portfolio. All Rights Reserved.</p>
+
+    <p>Made with care using HTML and CSS.</p>
+
+  </footer>
+
+  <button id="backToTop"
+          title="Back to top"
+          aria-label="Back to top">
+    ↑
+  </button>
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    // HEADER
+    const fixedHeader = document.getElementById("fixedHeader");
+
+    function updateHeaderOffset() {
+      document.body.style.paddingTop =
+        fixedHeader.offsetHeight + "px";
+
+      document.documentElement.style.setProperty(
+        "--header-height",
+        fixedHeader.offsetHeight + "px"
+      );
+    }
+
+    window.addEventListener("load", updateHeaderOffset);
+    window.addEventListener("resize", updateHeaderOffset);
+    updateHeaderOffset();
+
+
+    // IMAGE SLIDER
+    const slider = document.getElementById("bannerSlider");
+
+    let slides = Array.from(
+      slider.querySelectorAll(".banner-slide")
+    );
+
+    let currentSlide = 0;
+
+    const dotsBox = document.getElementById("bannerDots");
+
+    let slideTimer;
+
+    slides.forEach(img => {
+      img.addEventListener("error", () => {
+        img.classList.add("unavailable");
+        img.style.display = "none";
+        refreshSlides();
+      });
+    });
+
+    function refreshSlides() {
+
+      slides = Array.from(
+        slider.querySelectorAll(
+          ".banner-slide:not(.unavailable)"
+        )
+      );
+
+      if (currentSlide >= slides.length) {
+        currentSlide = 0;
+      }
+
+      dotsBox.innerHTML = "";
+
+      slides.forEach((slide, index) => {
+
+        const dot = document.createElement("button");
+
+        dot.type = "button";
+
+        dot.setAttribute(
+          "aria-label",
+          "Show banner " + (index + 1)
+        );
+
+        dot.addEventListener("click", () => {
+          showSlide(index);
+          restartTimer();
+        });
+
+        dotsBox.appendChild(dot);
+
+      });
+
+      showSlide(currentSlide);
+
+      document.getElementById("bannerPrev").hidden =
+        slides.length < 2;
+
+      document.getElementById("bannerNext").hidden =
+        slides.length < 2;
+
+      restartTimer();
+    }
+
+    function showSlide(index) {
+
+      if (!slides.length) return;
+
+      currentSlide =
+        (index + slides.length) % slides.length;
+
+      slides.forEach((slide, i) => {
+        slide.classList.toggle(
+          "active",
+          i === currentSlide
+        );
+      });
+
+      Array.from(dotsBox.children).forEach((dot, i) => {
+        dot.classList.toggle(
+          "active",
+          i === currentSlide
+        );
+      });
+    }
+
+    function restartTimer() {
+
+      clearInterval(slideTimer);
+
+      if (slides.length > 1) {
+        slideTimer = setInterval(() => {
+          showSlide(currentSlide + 1);
+        }, 5000);
+      }
+    }
+
+    document.getElementById("bannerPrev")
+      .addEventListener("click", () => {
+        showSlide(currentSlide - 1);
+        restartTimer();
+      });
+
+    document.getElementById("bannerNext")
+      .addEventListener("click", () => {
+        showSlide(currentSlide + 1);
+        restartTimer();
+      });
+
+    refreshSlides();
+
+
+    // FLIP CARDS
+    const cards = document.querySelectorAll(".flip-card");
+
+    cards.forEach(card => {
+      card.addEventListener("click", () => {
+        card.classList.toggle("flipped");
+      });
+    });
+
+    document.getElementById("flipAll")
+      .addEventListener("click", () => {
+        cards.forEach(card => {
+          card.classList.add("flipped");
+        });
+      });
+
+    document.getElementById("resetCards")
+      .addEventListener("click", () => {
+        cards.forEach(card => {
+          card.classList.remove("flipped");
+        });
+      });
+
+
+    // CONTACT FORM
+    // Replace this with your own email address.
+    document.getElementById("contactForm")
+      .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const recipient = "YOUR-EMAIL@example.com";
+
+        if (recipient === "YOUR-EMAIL@example.com") {
+          alert(
+            "Please replace YOUR-EMAIL@example.com in the HTML script with your own email address first."
+          );
+          return;
+        }
+
+        const name = document.getElementById("visitorName")
+          .value.trim();
+
+        const email = document.getElementById("visitorEmail")
+          .value.trim();
+
+        const message = document.getElementById("visitorMessage")
+          .value.trim();
+
+        const subject = encodeURIComponent(
+          "Portfolio message from " + name
+        );
+
+        const body = encodeURIComponent(
+          message +
+          "\n\nFrom: " + name +
+          "\nEmail: " + email
+        );
+
+        window.location.href =
+          "mailto:" + recipient +
+          "?subject=" + subject +
+          "&body=" + body;
+
+      });
+
+
+    // BACK TO TOP
+    const backToTop =
+      document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+
+      backToTop.style.display =
+        window.scrollY > 300 ? "block" : "none";
+
+    });
+
+    backToTop.addEventListener("click", () => {
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+
+    });
+
+
+    // NAVIGATION
+    const navLinks = document.querySelectorAll("nav a");
+
+    document.querySelectorAll('a[href^="#"]')
+      .forEach(link => {
+
+        link.addEventListener("click", event => {
+
+          const target = document.querySelector(
+            link.getAttribute("href")
+          );
+
+          if (!target) return;
+
+          event.preventDefault();
+
+          const top =
+            target.getBoundingClientRect().top +
+            window.scrollY -
+            fixedHeader.offsetHeight - 10;
+
+          window.scrollTo({
+            top: top,
+            behavior: "smooth"
+          });
+
+          navLinks.forEach(item => {
+            item.classList.toggle(
+              "active",
+              item === link
+            );
+          });
+
+        });
+
+      });
+
+
+    // ACTIVE SECTION
+    const observer = new IntersectionObserver(
+      entries => {
+
+        entries.forEach(entry => {
+
+          if (entry.isIntersecting) {
+
+            navLinks.forEach(link => {
+
+              link.classList.toggle(
+                "active",
+                link.getAttribute("href") ===
+                "#" + entry.target.id
+              );
+
+            });
+
+          }
+
+        });
+
+      },
+      {
+        rootMargin: "-25% 0px -65% 0px"
+      }
+    );
+
+    document.querySelectorAll(
+      "#home, main .section"
+    ).forEach(section => {
+      observer.observe(section);
+    });
+
+  </script>
+
+</body>
+</html>
