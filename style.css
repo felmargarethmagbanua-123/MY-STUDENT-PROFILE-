@@ -298,3 +298,58 @@ footer .footer-name { color: white; font-size: 15px; font-weight: bold; }
   font-weight: 600;
   color: #db2777; /* Deep Pink */
 }
+
+/* Outer white card wrapper */
+.stats-container {
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.12);
+  max-width: 400px;
+  margin: 0 auto 30px auto;
+}
+
+/* Inner pink and purple gradient box */
+.stats-box {
+  background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%);
+  border-radius: 18px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  overflow: hidden;
+}
+
+/* Individual stat blocks */
+.stat-item {
+  padding: 24px 16px;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Subtle white divider lines matching your screenshot */
+.stat-item:nth-child(1) {
+  border-right: 1px solid rgba(255, 255, 255, 0.25);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.stat-item:nth-child(2) {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.stat-item:nth-child(3) {
+  border-right: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Numbers and labels */
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  color: #ffffff;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  margin: 0;
+  color: #fdf2f8; /* Soft pinkish-white for contrast */
+  font-weight: 500;
+}
